@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const KITCHEN_IMAGE = "photo://Moderne Einbauküche Montage";
+const KITCHEN_IMAGE = "https://img.b2bpic.net/free-vector/living-room-with-wide-lcd-tv-screen-night_107791-12119.jpg";
 
 export default function KuechenMoebelmontagePage() {
   return (
