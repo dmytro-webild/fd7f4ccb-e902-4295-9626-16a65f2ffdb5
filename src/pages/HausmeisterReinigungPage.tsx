@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const BUILDING_IMAGE = "photo://clean residential hallway staircase apartment building";
+const BUILDING_IMAGE = "https://img.b2bpic.net/free-photo/modern-styled-small-entryway_23-2150713071.jpg";
 
 export default function HausmeisterReinigungPage() {
   return (
