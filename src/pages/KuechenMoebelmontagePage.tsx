@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const KITCHEN_IMAGE = "photo://kitchen assembly installation without people";
+const KITCHEN_IMAGE = "https://img.b2bpic.net/free-photo/builtin-dishwasher-door-slightly-open-smart-kitchen_169016-71056.jpg";
 
 export default function KuechenMoebelmontagePage() {
   return (
