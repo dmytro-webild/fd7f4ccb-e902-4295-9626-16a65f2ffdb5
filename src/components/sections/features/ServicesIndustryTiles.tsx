@@ -33,8 +33,8 @@ const defaultItems: Industry[] = [
       "Möbel- und Schrankmontage",
       "Fachgerechter Ab- und Aufbau"
     ],
-    imageSrc: "photo://kitchen assembly installation without people",
-    imageAlt: "Fachgerechte Küchenmontage ohne Personen",
+    imageSrc: "https://img.b2bpic.net/free-photo/base-units-led-line-cooktop_169016-68864.jpg",
+    imageAlt: "Base units led line cooktop above",
     href: "/kuechen-moebelmontage"
   },
   {
