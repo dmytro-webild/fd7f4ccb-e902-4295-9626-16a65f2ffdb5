@@ -53,7 +53,10 @@ const NavbarBoxLinks = ({
   });
 
   const logo = logoSrc ? (
-    <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.5rem] w-auto max-w-[8rem] object-contain" />
+    <div className="flex items-center gap-2.5">
+      <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-9 w-auto object-contain" />
+      <span className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:var(--text-body-lg)] font-semibold leading-none tracking-[-0.03em]">{brand}</span>
+    </div>
   ) : (
     <p className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:var(--text-body-lg)] leading-none tracking-[-0.05em]">{brand}</p>
   );
@@ -70,7 +73,7 @@ const NavbarBoxLinks = ({
       >
         <div className="mx-auto flex w-[var(--container)] items-start justify-between gap-[1rem]">
           <div className="flex min-w-0 flex-1 items-center justify-between gap-[2rem] rounded-[0.5rem] bg-card p-[1rem] text-card-foreground lg:flex-none lg:justify-start lg:py-[1.25rem]">
-            <a href="#" className="flex min-w-0 shrink-0 items-center">
+            <a href="/" className="flex min-w-0 shrink-0 items-center">
               {logo}
             </a>
             {navItems.length > 0 && (
@@ -123,7 +126,7 @@ const NavbarBoxLinks = ({
             </div>
 
             <div className="relative mx-auto mt-[var(--gutter)] flex w-[var(--container)] items-center justify-between gap-[1rem] rounded-[0.5rem] bg-card p-[1rem] text-card-foreground">
-              <a href="#" onClick={() => setOpen(false)} className="flex min-w-0 shrink-0 items-center">
+              <a href="/" onClick={() => setOpen(false)} className="flex min-w-0 shrink-0 items-center">
                 {logo}
               </a>
               <button type="button" onClick={() => setOpen(false)} className="whitespace-nowrap font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase leading-none">

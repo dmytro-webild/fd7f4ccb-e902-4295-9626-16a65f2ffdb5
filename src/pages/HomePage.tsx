@@ -3,6 +3,8 @@ import ServicesIndustryTiles from "@/components/sections/features/ServicesIndust
 import TestimonialDeepCoverflow from "@/components/sections/testimonial/TestimonialDeepCoverflow";
 import LoaderHairlineColumns from "@/components/loaders/LoaderHairlineColumns";
 
+const MASCOT_URL = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882682-bwglp1up.png";
+
 export default function HomePage() {
   return (
     <>
@@ -18,9 +20,13 @@ export default function HomePage() {
             text: "Anfrage senden",
             href: "/kontakt"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/real-estate-concept-happy-young-man-searching-home-rent-holding-house-paper-maket-smiling-st_1258-160608.jpg"
-          imageAlt="Handwerker bei der Möbelmontage in einer Wohnung"
-          introDelay={1.7}
+          secondaryButton={{
+            text: "Jetzt anrufen: 0151 55777369",
+            href: "tel:+4915155777369"
+          }}
+          imageSrc={MASCOT_URL}
+          imageAlt="Hausmeisterservice Pan Maskottchen Eichhörnchen mit Wasserwaage"
+          introDelay={0.5}
         />
       </div>
 
@@ -31,50 +37,50 @@ export default function HomePage() {
           items={[
             {
               title: "Küchen- & Möbelmontage",
-              description: "Küchenaufbau, -abbau und Möbelmontage in Memmingen.",
+              description: "Küchenaufbau, -abbau, Küchenanpassung sowie Möbel- und Schrankmontage.",
               facts: [
                 "Küchenaufbau und -anpassung",
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/tiler-working-renovation-apartment_23-2149278551.jpg",
-              imageAlt: "Tiler working on renovation of apartment",
+              imageSrc: "photo://modern kitchen cabinet furniture interior clean without people",
+              imageAlt: "Moderne Holzküche",
               href: "/kuechen-moebelmontage"
             },
             {
               title: "Montage & Reparatur",
-              description: "Wandmontagen, TV-Geräte, Regale und Kleinreparaturen.",
+              description: "TV- und Wandmontagen (z. B. 98-Zoll-TV), Regale, Lampen, Spiegel und Kleinreparaturen.",
               facts: [
                 "TV- und Wandmontagen",
                 "Regale, Lampen und Spiegel",
                 "Kleinreparaturen aller Art"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/young-builder-orange-work-clothes-yellow-hardhat-using-electric-drill-making-hole-wall_574295-1572.jpg",
-              imageAlt: "Young builder in orange work clothes and yellow hardhat using electric drill for making hole in wall",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png",
+              imageAlt: "TV Wand mit Holzlamellen",
               href: "/montage-reparatur"
             },
             {
               title: "Bodenverlegung",
-              description: "Präzise Verlegung von Laminat- und Vinylböden.",
+              description: "Laminat- und Vinylbodenverlegung mit sauberem Zuschnitt und staubarmem Arbeiten.",
               facts: [
-                "Laminat- und Vinylboden",
+                "Laminat- & Vinylboden",
                 "Saubere Verlegearbeiten",
                 "Fachgerechte Vorbereitung"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-hand-using-electric-tool_23-2149394466.jpg",
-              imageAlt: "High angle hand using electric tool",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png",
+              imageAlt: "Festool Sauger für staubarmes Arbeiten",
               href: "/bodenverlegung"
             },
             {
               title: "Hausmeister & Reinigung",
-              description: "Treppenhausreinigung, Grünanlagen und Pflege.",
+              description: "Treppenhausreinigung, Gebäudereinigung, Außenbereich, Grünanlagen & Winterdienst.",
               facts: [
                 "Treppenhaus- & Reinigung",
                 "Pflege von Grünanlagen",
                 "Kehr- und Winterdienst"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/young-mother-cleaning-home_23-2150165389.jpg",
-              imageAlt: "Young mother cleaning home",
+              imageSrc: "photo://clean residential hallway staircase apartment building",
+              imageAlt: "Sauberes Treppenhaus und Gebäude",
               href: "/hausmeister-reinigung"
             }
           ]}
