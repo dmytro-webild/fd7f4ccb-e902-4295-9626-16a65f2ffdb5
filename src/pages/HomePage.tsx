@@ -43,7 +43,7 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/interior-design-modern-building_1262-3035.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/interior-design-modern-building_1262-3035.jpg?_wi=1",
               imageAlt: "kitchen assembly installation without people",
               href: "/kuechen-moebelmontage"
             },
@@ -79,7 +79,7 @@ export default function HomePage() {
                 "Pflege von Grünanlagen",
                 "Kehr- und Winterdienst"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/interior-design-modern-building_1262-3035.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/interior-design-modern-building_1262-3035.jpg?_wi=2",
               imageAlt: "Gepflegtes Treppenhaus und Wohngebäude",
               href: "/hausmeister-reinigung"
             }
