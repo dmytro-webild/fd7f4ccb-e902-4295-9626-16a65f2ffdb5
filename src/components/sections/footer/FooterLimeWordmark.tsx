@@ -1,124 +1,114 @@
-import { useEffect, useState } from "react";
-import { motion, useReducedMotion } from "motion/react";
-import { clsx, type ClassValue } from "clsx";
-import { twMerge } from "tailwind-merge";
-import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
-import HydraArrowPill from "@/components/kit/HydraArrowPill";
-import { useKitMotion } from "@/components/kit/kitMotion";
-
-const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
-
-type FooterLink = { text: string; href?: string };
-type FooterColumn = { title: string; links: FooterLink[] };
-
 type FooterLimeWordmarkProps = {
-  description?: string;
-  primaryButton?: { text: string; href?: string };
-  columns?: FooterColumn[];
-  wordmark?: string;
-  city?: string;
-  timeZone?: string;
-  copyright?: string;
   ariaLabel?: string;
   className?: string;
 };
 
-const defaultColumns: FooterColumn[] = [
-  { title: "Pages", links: [{ text: "Home" }, { text: "Projects" }, { text: "About" }, { text: "Contact" }] },
-  { title: "Social", links: [{ text: "Instagram" }, { text: "LinkedIn" }] },
-];
+const MASCOT_URL = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882682-bwglp1up.png";
 
-const formatTime = (timeZone: string) => {
-  try {
-    return new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false, timeZone }).format(new Date());
-  } catch {
-    return new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).format(new Date());
-  }
-};
-
-const FooterLimeWordmark = ({
-  description = "Start your project today. Tell us about your site and let's work together to reach your goals.",
-  primaryButton = { text: "Start a project", href: "#contact" },
-  columns = defaultColumns,
-  wordmark = "©Studio",
-  city = "Amsterdam",
-  timeZone = "Europe/Amsterdam",
-  copyright = "©2026 All rights reserved",
-  ariaLabel,
-  className,
-}: FooterLimeWordmarkProps) => {
-  const reduce = useReducedMotion();
-  const kit = useKitMotion();
-  const [time, setTime] = useState("");
-
-  useEffect(() => {
-    const tick = () => setTime(formatTime(timeZone));
-    tick();
-    const id = window.setInterval(tick, 1000);
-    return () => window.clearInterval(id);
-  }, [timeZone]);
-
-  const rise = (delay: number) => ({
-    initial: reduce ? false : { opacity: 0, y: 16 },
-    whileInView: { opacity: 1, y: 0 },
-    viewport: { once: true, margin: "0px 0px -5% 0px" },
-    transition: { duration: kit.base, ease: kit.ease, delay },
-  });
-
+const FooterLimeWordmark = ({ ariaLabel }: FooterLimeWordmarkProps) => {
   return (
-    <section aria-label={ariaLabel ?? "Footer"} data-tone="deep" className={cn("relative flex flex-col overflow-hidden bg-background pb-2 pt-[var(--section-space)] text-foreground", className)}>
-      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-1/2 grid w-[var(--container)] -translate-x-1/2 grid-cols-4">
-        {[0, 1, 2, 3].map((column) => (
-          <div key={column} className="border-l border-[color-mix(in_srgb,var(--deep-foreground)_8%,transparent)] last:border-r" />
-        ))}
-      </div>
-      <footer className="relative mx-auto flex w-[var(--container)] flex-col gap-[clamp(3.5rem,7.5vw,7rem)]">
-        <div className="flex flex-col gap-12 lg:flex-row lg:justify-between lg:gap-[var(--gap)]">
-          <div className="flex max-w-[25rem] flex-col items-start gap-4">
-            {description && (
-              <motion.p {...rise(0)} className="text-balance text-[length:var(--text-body-lg)] font-medium leading-[1.2] tracking-[-0.04em]">
-                {description}
-              </motion.p>
-            )}
-            {primaryButton && (
-              <motion.div {...rise(0.1)}>
-                <HydraArrowPill text={primaryButton.text} href={primaryButton.href} tone="lime" />
-              </motion.div>
-            )}
-          </div>
-          <div className="flex flex-wrap gap-x-[clamp(3rem,5.5vw,5rem)] gap-y-10">
-            {columns.map((column, index) => (
-              <motion.div key={column.title} {...rise(0.1 + index * 0.08)} className="flex flex-col gap-5 lg:flex-row lg:gap-16">
-                <p className="whitespace-nowrap pt-1 font-mono text-[length:var(--text-label)] uppercase leading-[1.2] before:content-['↳_']">{column.title}</p>
-                <ul className="flex flex-col gap-1">
-                  {column.links.map((link) => (
-                    <li key={link.text}>
-                      <a href={link.href ?? "#"} className="whitespace-nowrap text-[length:var(--text-body)] leading-[1.35] tracking-[-0.03em] transition-opacity hover:opacity-70">
-                        {link.text}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
-          <MaskedLineReveal
-            tag="p"
-            lines={[wordmark]}
-            duration={kit.slow}
-            className="w-auto whitespace-nowrap text-[length:clamp(4rem,11vw,10rem)] leading-[0.95] tracking-[-0.05em] [font-family:var(--font-heading)]"
-          />
-          <motion.div {...rise(0.2)} className="flex flex-col gap-3 pb-[clamp(0.25rem,1.2vw,1rem)] font-mono text-[length:var(--text-label)] uppercase leading-[1.2] lg:flex-row lg:gap-4">
-            <p className="whitespace-nowrap tabular-nums">
-              {city}: {time}
+    <footer aria-label={ariaLabel ?? "Footer"} className="w-full bg-[#1E3A4C] text-white py-10 px-4 sm:px-6">
+      <div className="mx-auto w-[var(--container)]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-white/15">
+          {/* Column 1: Small Mascot, short sentence, button */}
+          <div className="flex flex-col items-start gap-3">
+            <a href="/" className="flex items-center gap-2">
+              <img
+                src={MASCOT_URL}
+                alt="Hausmeisterservice Pan Eichhörnchen Maskottchen"
+                className="h-12 w-auto object-contain"
+              />
+            </a>
+            <p className="text-white/80 text-sm leading-relaxed">
+              Ihr zuverlässiger Partner für Hausmeister- und Montageservices in Memmingen und Umgebung.
             </p>
-            <p className="whitespace-nowrap">{copyright}</p>
-          </motion.div>
+            <a
+              href="/kontakt"
+              className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-[#4A8F3C] text-white font-medium text-xs sm:text-sm hover:bg-[#3f7a33] transition-colors mt-1"
+            >
+              Anfrage senden
+            </a>
+          </div>
+
+          {/* Column 2: Leistungen */}
+          <div className="flex flex-col gap-3">
+            <h4 className="font-semibold text-white text-base tracking-wide font-[family-name:var(--font-heading)]">
+              Leistungen
+            </h4>
+            <ul className="flex flex-col gap-2 text-sm text-white/80">
+              <li>
+                <a href="/kuechen-moebelmontage" className="hover:text-white transition-colors">
+                  Küchen- & Möbelmontage
+                </a>
+              </li>
+              <li>
+                <a href="/montage-reparatur" className="hover:text-white transition-colors">
+                  Montage & Reparatur
+                </a>
+              </li>
+              <li>
+                <a href="/bodenverlegung" className="hover:text-white transition-colors">
+                  Bodenverlegung
+                </a>
+              </li>
+              <li>
+                <a href="/hausmeister-reinigung" className="hover:text-white transition-colors">
+                  Hausmeister & Reinigung
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 3: Kontakt */}
+          <div className="flex flex-col gap-3">
+            <h4 className="font-semibold text-white text-base tracking-wide font-[family-name:var(--font-heading)]">
+              Kontakt
+            </h4>
+            <ul className="flex flex-col gap-2 text-sm text-white/80">
+              <li>
+                <a href="tel:+4915155777369" className="hover:text-white transition-colors">
+                  0151 55777369
+                </a>
+              </li>
+              <li>
+                <a href="mailto:hausmeisterservice.pan@gmail.com" className="hover:text-white transition-colors break-all">
+                  hausmeisterservice.pan@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="/kontakt" className="hover:text-white transition-colors">
+                  Memmingen und Umgebung
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4: Rechtliches */}
+          <div className="flex flex-col gap-3">
+            <h4 className="font-semibold text-white text-base tracking-wide font-[family-name:var(--font-heading)]">
+              Rechtliches
+            </h4>
+            <ul className="flex flex-col gap-2 text-sm text-white/80">
+              <li>
+                <a href="/impressum" className="hover:text-white transition-colors">
+                  Impressum
+                </a>
+              </li>
+              <li>
+                <a href="/datenschutz" className="hover:text-white transition-colors">
+                  Datenschutz
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
-      </footer>
-    </section>
+
+        {/* Bottom copyright line */}
+        <div className="pt-6 text-center text-xs text-white/70">
+          © 2026 Hausmeisterservice Pan
+        </div>
+      </div>
+    </footer>
   );
 };
 
