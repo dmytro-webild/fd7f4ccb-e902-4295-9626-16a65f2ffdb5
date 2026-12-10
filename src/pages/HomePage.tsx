@@ -43,8 +43,8 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "photo://modern kitchen cabinet furniture interior clean without people",
-              imageAlt: "Moderne Holzküche",
+              imageSrc: "https://img.b2bpic.net/free-photo/3d-rendering-white-minimal-kitchen-with-wood-decoration_105762-2219.jpg",
+              imageAlt: "3d rendering white minimal kitchen with wood decoration",
               href: "/kuechen-moebelmontage"
             },
             {
@@ -79,8 +79,8 @@ export default function HomePage() {
                 "Pflege von Grünanlagen",
                 "Kehr- und Winterdienst"
               ],
-              imageSrc: "photo://clean residential hallway staircase apartment building",
-              imageAlt: "Sauberes Treppenhaus und Gebäude",
+              imageSrc: "https://img.b2bpic.net/free-photo/interior-design-modern-building_1262-3035.jpg",
+              imageAlt: "Interior design of modern building",
               href: "/hausmeister-reinigung"
             }
           ]}
