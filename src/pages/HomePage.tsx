@@ -43,8 +43,8 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/marble-wall-living-room-mock-up_43614-920.jpg",
-              imageAlt: "Marble on wall in living room for mock up",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png",
+              imageAlt: "Moderne Einbauküche mit Holzfronten",
               href: "/kuechen-moebelmontage"
             },
             {
@@ -55,8 +55,8 @@ export default function HomePage() {
                 "Regale, Lampen und Spiegel",
                 "Kleinreparaturen aller Art"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png?_wi=2",
-              imageAlt: "TV-Wand mit Holzlamellen",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243754-rmndrh6f.jpg",
+              imageAlt: "TV-Wand mit Holzlamellen und Fernseher",
               href: "/montage-reparatur"
             },
             {

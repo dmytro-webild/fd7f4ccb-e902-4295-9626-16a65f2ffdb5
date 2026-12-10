@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const MAIN_TV_IMAGE = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png";
+const MAIN_TV_IMAGE = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243754-rmndrh6f.jpg";
 const FESTOOL_DRILL_IMAGE = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882684-3z57oxgs.png";
 
 export default function MontageReparaturPage() {

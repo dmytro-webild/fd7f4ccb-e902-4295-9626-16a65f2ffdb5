@@ -33,8 +33,8 @@ const defaultItems: Industry[] = [
       "Möbel- und Schrankmontage",
       "Fachgerechter Ab- und Aufbau"
     ],
-    imageSrc: "https://img.b2bpic.net/free-photo/blend-minimal-nordic-interior-design-with-japanese-wabi-sabi-style_23-2151160101.jpg",
-    imageAlt: "Blend of minimal nordic interior design with japanese wabi-sabi style",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png",
+    imageAlt: "Moderne Einbauküche mit Holzfronten",
     href: "/kuechen-moebelmontage"
   },
   {
@@ -45,8 +45,8 @@ const defaultItems: Industry[] = [
       "Regale, Lampen und Spiegel",
       "Kleinreparaturen aller Art"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png?_wi=1",
-    imageAlt: "TV-Wand mit Holzlamellen",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243754-rmndrh6f.jpg",
+    imageAlt: "TV-Wand mit Holzlamellen und Fernseher",
     href: "/montage-reparatur"
   },
   {

@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const KITCHEN_IMAGE = "https://img.b2bpic.net/free-vector/living-room-with-wide-lcd-tv-screen-night_107791-12119.jpg";
+const KITCHEN_IMAGE = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png";
 
 export default function KuechenMoebelmontagePage() {
   return (
