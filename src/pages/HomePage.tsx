@@ -43,8 +43,8 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "photo://kitchen assembly installation without people",
-              imageAlt: "Fachgerechte Küchenmontage ohne Personen",
+              imageSrc: "https://img.b2bpic.net/free-photo/interior-design-modern-building_1262-3035.jpg",
+              imageAlt: "kitchen assembly installation without people",
               href: "/kuechen-moebelmontage"
             },
             {
