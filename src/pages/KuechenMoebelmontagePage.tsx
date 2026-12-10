@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const KITCHEN_IMAGE = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png";
+const KITCHEN_IMAGE = "https://img.b2bpic.net/free-photo/builtin-dishwasher-door-slightly-open-smart-kitchen_169016-71056.jpg";
 
 export default function KuechenMoebelmontagePage() {
   return (
@@ -83,7 +83,7 @@ export default function KuechenMoebelmontagePage() {
             <div className="rounded-xl overflow-hidden border border-[#D9E2E7] bg-white shadow-md">
               <Media
                 src={KITCHEN_IMAGE}
-                alt="Moderne Einbauküche mit Holzfronten"
+                alt="Fachgerechte Küchenmontage ohne Personen"
                 className="w-full h-auto object-cover"
               />
               <div className="p-4 bg-[#1E3A4C] text-white text-sm text-center font-medium">
