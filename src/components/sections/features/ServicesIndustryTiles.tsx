@@ -33,8 +33,8 @@ const defaultItems: Industry[] = [
       "Möbel- und Schrankmontage",
       "Fachgerechter Ab- und Aufbau"
     ],
-    imageSrc: "photo://Moderne Einbauküche",
-    imageAlt: "Professionelle Küchen- und Möbelmontage",
+    imageSrc: "https://img.b2bpic.net/free-photo/blend-minimal-nordic-interior-design-with-japanese-wabi-sabi-style_23-2151160101.jpg",
+    imageAlt: "Blend of minimal nordic interior design with japanese wabi-sabi style",
     href: "/kuechen-moebelmontage"
   },
   {
