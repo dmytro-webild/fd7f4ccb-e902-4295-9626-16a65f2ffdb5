@@ -55,7 +55,7 @@ export default function HomePage() {
                 "Regale, Lampen und Spiegel",
                 "Kleinreparaturen aller Art"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png?_wi=2",
               imageAlt: "TV Wand mit Holzlamellen",
               href: "/montage-reparatur"
             },
@@ -67,7 +67,7 @@ export default function HomePage() {
                 "Saubere Verlegearbeiten",
                 "Fachgerechte Vorbereitung"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png?_wi=2",
               imageAlt: "Festool Sauger für staubarmes Arbeiten",
               href: "/bodenverlegung"
             },

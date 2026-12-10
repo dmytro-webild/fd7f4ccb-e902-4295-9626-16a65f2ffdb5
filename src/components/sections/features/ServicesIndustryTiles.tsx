@@ -33,7 +33,7 @@ const defaultItems: Industry[] = [
       "Möbel- und Schrankmontage",
       "Fachgerechter Ab- und Aufbau"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png?_wi=1",
     imageAlt: "Moderne Holzküche",
     href: "/kuechen-moebelmontage"
   },
@@ -57,7 +57,7 @@ const defaultItems: Industry[] = [
       "Saubere Verlegearbeiten",
       "Fachgerechte Vorbereitung"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png?_wi=1",
     imageAlt: "Festool Sauger für staubarmes Arbeiten",
     href: "/bodenverlegung"
   },
