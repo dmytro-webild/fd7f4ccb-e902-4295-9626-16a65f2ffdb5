@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const KITCHEN_IMAGE = "https://img.b2bpic.net/free-photo/diagonal-kitchen-cabinet-samples-with-textures-colors-modern-furniture-design-background_169016-72100.jpg";
+const KITCHEN_IMAGE = "photo://Moderne Einbauküche Montage";
 
 export default function KuechenMoebelmontagePage() {
   return (
@@ -41,7 +41,7 @@ export default function KuechenMoebelmontagePage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Services List */}
           <div className="lg:col-span-7 flex flex-col gap-8">
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Küchenaufbau
               </h2>
@@ -50,7 +50,7 @@ export default function KuechenMoebelmontagePage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Küchenabbau
               </h2>
@@ -59,7 +59,7 @@ export default function KuechenMoebelmontagePage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Küchenanpassung
               </h2>
@@ -68,7 +68,7 @@ export default function KuechenMoebelmontagePage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Möbel- und Schrankmontage
               </h2>
@@ -80,13 +80,13 @@ export default function KuechenMoebelmontagePage() {
 
           {/* Image */}
           <div className="lg:col-span-5 sticky top-28">
-            <div className="rounded-xl overflow-hidden border border-border bg-card shadow-md">
+            <div className="rounded-xl overflow-hidden border border-[#D9E2E7] bg-white shadow-md">
               <Media
                 src={KITCHEN_IMAGE}
                 alt="Moderne Einbauküche mit Holzfronten"
                 className="w-full h-auto object-cover"
               />
-              <div className="p-4 bg-[#1E3A4C] text-white text-sm text-center">
+              <div className="p-4 bg-[#1E3A4C] text-white text-sm text-center font-medium">
                 Höchste Genauigkeit bei jedem Auf- & Umbau
               </div>
             </div>

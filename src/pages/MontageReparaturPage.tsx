@@ -42,7 +42,7 @@ export default function MontageReparaturPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Services List */}
           <div className="lg:col-span-7 flex flex-col gap-8">
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 TV- und Wandmontagen (z. B. 98-Zoll-TV)
               </h2>
@@ -51,7 +51,7 @@ export default function MontageReparaturPage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Regale, Lampen und Spiegel
               </h2>
@@ -60,7 +60,7 @@ export default function MontageReparaturPage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Individuelle Montagelösungen
               </h2>
@@ -69,7 +69,7 @@ export default function MontageReparaturPage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Kleinreparaturen und Instandhaltung
               </h2>
@@ -81,7 +81,7 @@ export default function MontageReparaturPage() {
 
           {/* Images Column */}
           <div className="lg:col-span-5 flex flex-col gap-6 sticky top-28">
-            <div className="rounded-xl overflow-hidden border border-border bg-card shadow-md">
+            <div className="rounded-xl overflow-hidden border border-[#D9E2E7] bg-white shadow-md">
               <Media
                 src={MAIN_TV_IMAGE}
                 alt="TV-Wand mit modernen Holzlamellen"
@@ -92,7 +92,7 @@ export default function MontageReparaturPage() {
               </div>
             </div>
 
-            <div className="rounded-xl overflow-hidden border border-border bg-card shadow-md">
+            <div className="rounded-xl overflow-hidden border border-[#D9E2E7] bg-white shadow-md">
               <Media
                 src={FESTOOL_DRILL_IMAGE}
                 alt="Festool KHC 18 Akku-Bohrhammer Werkzeug"

@@ -33,8 +33,8 @@ const defaultItems: Industry[] = [
       "Möbel- und Schrankmontage",
       "Fachgerechter Ab- und Aufbau"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png?_wi=1",
-    imageAlt: "Moderne Holzküche",
+    imageSrc: "photo://Moderne Einbauküche",
+    imageAlt: "Professionelle Küchen- und Möbelmontage",
     href: "/kuechen-moebelmontage"
   },
   {
@@ -45,8 +45,8 @@ const defaultItems: Industry[] = [
       "Regale, Lampen und Spiegel",
       "Kleinreparaturen aller Art"
     ],
-    imageSrc: "https://img.b2bpic.net/free-photo/gray-sofa-living-room-with-copy-space_43614-926.jpg",
-    imageAlt: "Gray sofa in living room with copy space",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png",
+    imageAlt: "TV-Wand mit Holzlamellen",
     href: "/montage-reparatur"
   },
   {
@@ -57,7 +57,7 @@ const defaultItems: Industry[] = [
       "Saubere Verlegearbeiten",
       "Fachgerechte Vorbereitung"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png",
     imageAlt: "Festool Sauger für staubarmes Arbeiten",
     href: "/bodenverlegung"
   },
@@ -70,7 +70,7 @@ const defaultItems: Industry[] = [
       "Kehr- und Winterdienst"
     ],
     imageSrc: "https://img.b2bpic.net/free-photo/low-angle-view-concrete-stairs-with-central-bicycle-ramp-japan_1308-190410.jpg",
-    imageAlt: "Low Angle View of Concrete Stairs with Central Bicycle Ramp in Japan",
+    imageAlt: "Gepflegtes Treppenhaus und Wohngebäude",
     href: "/hausmeister-reinigung"
   }
 ];
@@ -117,11 +117,11 @@ const ServicesIndustryTiles = ({
             <a
               key={index}
               href={item.href}
-              className="group flex flex-col justify-between rounded-xl border border-border bg-card p-5 hover:border-[#4A8F3C] hover:shadow-lg transition-all duration-300"
+              className="group flex flex-col justify-between rounded-xl border border-[#D9E2E7] bg-white p-5 hover:border-[#4A8F3C] hover:shadow-lg transition-all duration-300"
             >
               <div>
                 {item.imageSrc && (
-                  <div className="aspect-[4/3] w-full overflow-hidden rounded-lg mb-4 bg-muted/30">
+                  <div className="aspect-[4/3] w-full overflow-hidden rounded-lg mb-4 bg-gray-50">
                     <Media
                       src={item.imageSrc}
                       alt={item.imageAlt ?? item.title}
@@ -131,7 +131,7 @@ const ServicesIndustryTiles = ({
                     />
                   </div>
                 )}
-                <h3 className="text-xl font-bold text-[#1E3A4C] mb-2 group-hover:text-[#4A8F3C] transition-colors font-[family-name:var(--font-heading)]">
+                <h3 className="text-xl font-bold text-[#1E3A4C] mb-2 font-[family-name:var(--font-heading)]">
                   {item.title}
                 </h3>
                 {item.description && (
@@ -140,18 +140,18 @@ const ServicesIndustryTiles = ({
                   </p>
                 )}
                 {item.facts && item.facts.length > 0 && (
-                  <ul className="flex flex-col gap-1.5 mb-6 text-xs text-muted-foreground border-t border-border pt-3">
+                  <ul className="flex flex-col gap-1.5 mb-6 text-xs text-muted-foreground border-t border-[#D9E2E7] pt-3">
                     {item.facts.map((fact, fIdx) => (
                       <li key={fIdx} className="flex items-center gap-2">
                         <span className="text-[#4A8F3C] font-bold">✓</span>
-                        <span>{fact}</span>
+                        <span className="text-foreground/90">{fact}</span>
                       </li>
                     ))}
                   </ul>
                 )}
               </div>
 
-              <div className="pt-2 border-t border-border/50 flex items-center justify-between">
+              <div className="pt-2 border-t border-[#D9E2E7] flex items-center justify-between">
                 <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#4A8F3C] group-hover:translate-x-1 transition-transform">
                   {linkText}
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">

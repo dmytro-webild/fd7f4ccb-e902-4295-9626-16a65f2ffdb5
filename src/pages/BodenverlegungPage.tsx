@@ -41,7 +41,7 @@ export default function BodenverlegungPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Services List */}
           <div className="lg:col-span-7 flex flex-col gap-8">
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Laminatbodenverlegung
               </h2>
@@ -50,7 +50,7 @@ export default function BodenverlegungPage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Vinylbodenverlegung
               </h2>
@@ -59,7 +59,7 @@ export default function BodenverlegungPage() {
               </p>
             </div>
 
-            <div className="p-6 rounded-xl border border-border bg-card">
+            <div className="p-6 rounded-xl border border-[#D9E2E7] bg-white">
               <h2 className="text-xl font-bold text-[#1E3A4C] mb-3 font-[family-name:var(--font-heading)]">
                 Sockelleisten und Türabschlüsse
               </h2>
@@ -87,7 +87,7 @@ export default function BodenverlegungPage() {
 
           {/* Image */}
           <div className="lg:col-span-5 sticky top-28">
-            <div className="rounded-xl overflow-hidden border border-border bg-card shadow-md">
+            <div className="rounded-xl overflow-hidden border border-[#D9E2E7] bg-white shadow-md">
               <Media
                 src={FESTOOL_VACUUM_IMAGE}
                 alt="Festool CTL 26 E Absaugmobil für staubarmes Arbeiten"
