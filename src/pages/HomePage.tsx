@@ -43,8 +43,8 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/3d-rendering-white-minimal-kitchen-with-wood-decoration_105762-2219.jpg",
-              imageAlt: "3d rendering white minimal kitchen with wood decoration",
+              imageSrc: "https://img.b2bpic.net/free-photo/marble-wall-living-room-mock-up_43614-920.jpg",
+              imageAlt: "Marble on wall in living room for mock up",
               href: "/kuechen-moebelmontage"
             },
             {
@@ -55,8 +55,8 @@ export default function HomePage() {
                 "Regale, Lampen und Spiegel",
                 "Kleinreparaturen aller Art"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png?_wi=2",
-              imageAlt: "TV Wand mit Holzlamellen",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882686-78vef5ap.png",
+              imageAlt: "TV-Wand mit Holzlamellen",
               href: "/montage-reparatur"
             },
             {
@@ -67,7 +67,7 @@ export default function HomePage() {
                 "Saubere Verlegearbeiten",
                 "Fachgerechte Vorbereitung"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796939882692-7qm2vjsh.png",
               imageAlt: "Festool Sauger für staubarmes Arbeiten",
               href: "/bodenverlegung"
             },
@@ -80,7 +80,7 @@ export default function HomePage() {
                 "Kehr- und Winterdienst"
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/interior-design-modern-building_1262-3035.jpg",
-              imageAlt: "Interior design of modern building",
+              imageAlt: "Gepflegtes Treppenhaus und Wohngebäude",
               href: "/hausmeister-reinigung"
             }
           ]}
