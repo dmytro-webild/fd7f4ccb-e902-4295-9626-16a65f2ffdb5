@@ -33,8 +33,8 @@ const defaultItems: Industry[] = [
       "Möbel- und Schrankmontage",
       "Fachgerechter Ab- und Aufbau"
     ],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png?_wi=1",
-    imageAlt: "Moderne Einbauküche mit Holzfronten",
+    imageSrc: "photo://kitchen assembly installation without people",
+    imageAlt: "Fachgerechte Küchenmontage ohne Personen",
     href: "/kuechen-moebelmontage"
   },
   {

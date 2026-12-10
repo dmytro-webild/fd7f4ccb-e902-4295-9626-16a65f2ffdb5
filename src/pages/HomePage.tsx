@@ -43,8 +43,8 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png?_wi=2",
-              imageAlt: "Moderne Einbauküche mit Holzfronten",
+              imageSrc: "photo://kitchen assembly installation without people",
+              imageAlt: "Fachgerechte Küchenmontage ohne Personen",
               href: "/kuechen-moebelmontage"
             },
             {
@@ -90,28 +90,22 @@ export default function HomePage() {
       <div id="testimonial" data-webild-section="TestimonialDeepCoverflow" data-webild-section-id="TestimonialDeepCoverflow-1" data-section="testimonial">
         <TestimonialDeepCoverflow
           title="5,0 von 5 Sternen bei MyHammer"
-          description="18 echte Bewertungen von zufriedenen Kunden aus Memmingen und Umgebung."
+          description="18 Bewertungen auf MyHammer"
           items={[
             {
               name: "C. M.",
               role: "Bad Wörishofen",
-              quote: "Perfekt! Sorgsam, präzise und ohne Drama. Ein Schrankbett ist knifflig. Ich bin absolut zufrieden mit dem Ergebnis.",
-              imageSrc: "https://img.b2bpic.net/free-photo/couple-assembling-bed_23-2147782392.jpg",
-              imageAlt: "couple assembling furniture with drill"
+              quote: "Perfekt! Sorgsam, präzise und ohne Drama. Ein Schrankbett ist eine Herausforderung. Ich bin absolut zufrieden mit dem Ergebnis."
             },
             {
               name: "Seda G.",
               role: "Kempten",
-              quote: "Super netter Kontakt. Alles lief reibungslos. Tolle Arbeit. Immer wieder gerne.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-smiling-professional-woman-having-coffee-break-her-full-working-day-she-holds-paper-cup-outdoors-near-business-building-while-relaxing-enjoying-her-beverage_158595-6859.jpg",
-              imageAlt: "woman holding coffee cup"
+              quote: "Super netter Kontakt. Alles lief reibungslos. Tolle Arbeit. Immer wieder gerne."
             },
             {
               name: "Torben P.",
               role: "Tettnang",
-              quote: "Sehr freundlicher Helfer, der unsere Aufgaben zu unserer vollen Zufriedenheit erledigt hat. Sehr gerne wieder!",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-grandma-girl-cooking_23-2149168291.jpg",
-              imageAlt: "woman and girl inspecting kitchen"
+              quote: "Sehr freundlicher Helfer, der unsere Aufgaben zu unserer vollen Zufriedenheit erledigt hat. Wir werden ihn bei nächster Gelegenheit gerne wieder beauftragen."
             }
           ]}
         />

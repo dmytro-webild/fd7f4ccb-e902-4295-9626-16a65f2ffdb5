@@ -94,13 +94,12 @@ export default function KontaktPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label htmlFor="email" className="block text-sm font-medium text-foreground mb-1">
-                        E-Mail *
+                        E-Mail (optional)
                       </label>
                       <input
                         type="email"
                         id="email"
                         name="email"
-                        required
                         placeholder=""
                         className="w-full px-4 py-2.5 rounded-lg border border-input bg-background text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-[#4A8F3C]"
                       />
@@ -108,12 +107,13 @@ export default function KontaktPage() {
 
                     <div>
                       <label htmlFor="phone" className="block text-sm font-medium text-foreground mb-1">
-                        Telefonnummer
+                        Telefon *
                       </label>
                       <input
                         type="tel"
                         id="phone"
                         name="phone"
+                        required
                         placeholder="z. B. 0151 55777369"
                         className="w-full px-4 py-2.5 rounded-lg border border-input bg-background text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-[#4A8F3C]"
                       />
@@ -157,13 +157,21 @@ export default function KontaktPage() {
                     </div>
                   )}
 
-                  <button
-                    type="submit"
-                    disabled={form.sending}
-                    className="w-full py-3 px-6 rounded-full bg-[#4A8F3C] text-white font-medium text-base hover:bg-[#3f7a33] transition-colors disabled:opacity-50"
-                  >
-                    {form.sending ? "Wird gesendet..." : "Nachricht jetzt absenden"}
-                  </button>
+                  <div>
+                    <button
+                      type="submit"
+                      disabled={form.sending}
+                      className="w-full py-3 px-6 rounded-full bg-[#4A8F3C] text-white font-medium text-base hover:bg-[#3f7a33] transition-colors disabled:opacity-50 cursor-pointer"
+                    >
+                      {form.sending ? "Wird gesendet..." : "Nachricht jetzt absenden"}
+                    </button>
+                    <p className="text-xs text-muted-foreground text-center mt-3 leading-relaxed">
+                      Ihre Angaben werden nur zur Bearbeitung Ihrer Anfrage verwendet. Mehr in der{" "}
+                      <a href="/datenschutz" className="underline hover:text-[#4A8F3C] transition-colors">
+                        Datenschutzerklärung
+                      </a>.
+                    </p>
+                  </div>
                 </form>
               )}
             </div>

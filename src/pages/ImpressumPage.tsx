@@ -15,10 +15,11 @@ export default function ImpressumPage() {
         <div className="flex flex-col gap-6 text-foreground/85 leading-relaxed">
           <div>
             <h2 className="text-lg font-bold text-[#1E3A4C] mb-2 font-[family-name:var(--font-heading)]">
-              Angaben gemäß § 5 TMG
+              Angaben gemäß § 5 DDG
             </h2>
             <p>Hausmeisterservice Pan</p>
-            <p>Memmingen und Umgebung</p>
+            <p>Inhaber: [NAME]</p>
+            <p>[STRASSE, PLZ] Memmingen</p>
           </div>
 
           <div>
@@ -31,10 +32,18 @@ export default function ImpressumPage() {
 
           <div>
             <h2 className="text-lg font-bold text-[#1E3A4C] mb-2 font-[family-name:var(--font-heading)]">
-              Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
+              Umsatzsteuer-ID
+            </h2>
+            <p>USt-IdNr.: [EINTRAGEN]</p>
+          </div>
+
+          <div>
+            <h2 className="text-lg font-bold text-[#1E3A4C] mb-2 font-[family-name:var(--font-heading)]">
+              Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
             </h2>
             <p>Hausmeisterservice Pan</p>
-            <p>Memmingen</p>
+            <p>Inhaber: [NAME]</p>
+            <p>[STRASSE, PLZ] Memmingen</p>
           </div>
         </div>
       </div>
