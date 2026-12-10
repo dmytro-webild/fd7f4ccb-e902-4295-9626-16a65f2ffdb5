@@ -1,6 +1,6 @@
 import Media from "@/components/kit/Media";
 
-const KITCHEN_IMAGE = "photo://modern kitchen cabinet furniture interior clean without people";
+const KITCHEN_IMAGE = "https://img.b2bpic.net/free-photo/diagonal-kitchen-cabinet-samples-with-textures-colors-modern-furniture-design-background_169016-72100.jpg";
 
 export default function KuechenMoebelmontagePage() {
   return (
