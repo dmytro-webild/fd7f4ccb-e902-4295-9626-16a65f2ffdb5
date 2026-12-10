@@ -43,8 +43,8 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "photo://Moderne Einbauküche",
-              imageAlt: "Professionelle Küchen- und Möbelmontage",
+              imageSrc: "https://img.b2bpic.net/free-photo/marble-wall-living-room-mock-up_43614-920.jpg",
+              imageAlt: "Marble on wall in living room for mock up",
               href: "/kuechen-moebelmontage"
             },
             {
