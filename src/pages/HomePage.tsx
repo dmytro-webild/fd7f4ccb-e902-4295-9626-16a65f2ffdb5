@@ -43,7 +43,7 @@ export default function HomePage() {
                 "Möbel- und Schrankmontage",
                 "Fachgerechter Ab- und Aufbau"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243751-jo7b5tfe.png?_wi=2",
               imageAlt: "Moderne Einbauküche mit Holzfronten",
               href: "/kuechen-moebelmontage"
             },
@@ -55,7 +55,7 @@ export default function HomePage() {
                 "Regale, Lampen und Spiegel",
                 "Kleinreparaturen aller Art"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243754-rmndrh6f.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796941243754-rmndrh6f.jpg?_wi=2",
               imageAlt: "TV-Wand mit Holzlamellen und Fernseher",
               href: "/montage-reparatur"
             },
