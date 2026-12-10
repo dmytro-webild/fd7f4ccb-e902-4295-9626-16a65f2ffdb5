@@ -45,8 +45,8 @@ const defaultItems: Industry[] = [
       "Regale, Lampen und Spiegel",
       "Kleinreparaturen aller Art"
     ],
-    imageSrc: "photo://modern TV wall with wood slats accent wall",
-    imageAlt: "TV Wand mit Holzlamellen",
+    imageSrc: "https://img.b2bpic.net/free-photo/gray-sofa-living-room-with-copy-space_43614-926.jpg",
+    imageAlt: "Gray sofa in living room with copy space",
     href: "/montage-reparatur"
   },
   {
@@ -69,8 +69,8 @@ const defaultItems: Industry[] = [
       "Pflege von Grünanlagen",
       "Kehr- und Winterdienst"
     ],
-    imageSrc: "photo://clean residential hallway staircase apartment building",
-    imageAlt: "Sauberes Treppenhaus und Gebäude",
+    imageSrc: "https://img.b2bpic.net/free-photo/low-angle-view-concrete-stairs-with-central-bicycle-ramp-japan_1308-190410.jpg",
+    imageAlt: "Low Angle View of Concrete Stairs with Central Bicycle Ramp in Japan",
     href: "/hausmeister-reinigung"
   }
 ];
